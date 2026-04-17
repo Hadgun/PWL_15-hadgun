@@ -13,11 +13,13 @@ class DatabaseSeeder extends Seeder
     /**
      * Seed the application's database.
      */
+
     public function run(): void
     {
         $this->call([
             BookshelfsSeeder::class,
-            UsersSeeder::class
+            // UsersSeeder::class,
+            // BookSeeder::class
         ]);
     }
 }

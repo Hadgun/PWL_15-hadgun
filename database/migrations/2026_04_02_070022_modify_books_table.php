@@ -14,7 +14,7 @@ return new class extends Migration
         Schema::table('books', function(Blueprint $table){
             $table->foreign('bookshelf_id')
                   ->references('id')
-                  ->on('bookshelfs')
+                  ->on('bookshelves')
                   ->onDelete('cascade')
                   ->onUpdate('cascade');
         });

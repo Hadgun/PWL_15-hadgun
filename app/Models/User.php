@@ -18,6 +18,9 @@ class User extends Authenticatable
      *
      * @var list<string>
      */
+
+    protected $primarykey = 'npm';
+
     protected $fillable = [
         'name',
         'email',
