@@ -18,6 +18,8 @@ php artisan make:controller BookController
 
 #php artisan make:model Book -mcr
 Model+migrasi
+#
+composer require maatwebsite/excel
 
 #laravel bridge 
 composer require nama-vendor/nama-package
