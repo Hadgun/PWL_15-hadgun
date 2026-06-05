@@ -1,0 +1,43 @@
+composer install
+cp .env.example .env
+php artisan key:generate
+
+composer require laravel/breeze --dev
+php artisan breeze:install
+
+npm install
+npm run build
+npm run dev
+php artisan migrate
+php artisan serve
+
+##migrasi
+php artisan make:migration create_books_table
+#
+php artisan make:controller BookController
+
+#php artisan make:model Book -mcr
+Model+migrasi
+
+#laravel bridge 
+composer require nama-vendor/nama-package
+
+php artisan vendor:publish
+php artisan package:install
+
+# sanctum 
+composer require laravel/sanctum
+php artisan sanctum:install
+php artisan migrate
+composer show laravel/sanctum
+#Laravel 11,12
+composer require laravel/sanctum
+php artisan install:api
+
+#buat
+
+cd nama_project
+composer install
+cp .env.example .env
+php artisan key:generate
+
